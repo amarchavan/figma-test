@@ -1,6 +1,5 @@
 import React from 'react';
 import { Link, Outlet, useLocation } from 'react-router-dom';
-import { LentraLogo } from '../assets/LentraLogo';
 
 export function Layout() {
   const location = useLocation();
@@ -16,16 +15,16 @@ export function Layout() {
           <ul className="flex">
             <li>
               <Link 
-                to="/"
-                className={`px-4 py-2 block transition-colors hover:bg-muted ${isActive('/') ? 'bg-primary text-primary-foreground' : 'text-foreground'}`}
+                to="/playground"
+                className={`px-4 py-2 block transition-colors hover:bg-muted ${isActive('/playground') ? 'bg-primary text-primary-foreground' : 'text-foreground'}`}
               >
                 Design System
               </Link>
             </li>
             <li>
               <Link 
-                to="/loan-application"
-                className={`px-4 py-2 block transition-colors hover:bg-muted ${isActive('/loan-application') ? 'bg-primary text-primary-foreground' : 'text-foreground'}`}
+                to="/playground/loan-application"
+                className={`px-4 py-2 block transition-colors hover:bg-muted ${isActive('/playground/loan-application') ? 'bg-primary text-primary-foreground' : 'text-foreground'}`}
               >
                 Loan Application
               </Link>
